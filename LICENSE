@@ -1,0 +1,12 @@
+Copyright (c) 2026 dinoseg authors. All rights reserved.
+
+This repository and its contents (the "Materials") are proprietary and
+confidential. No license or other rights, express or implied, are granted.
+Without the prior written permission of the copyright holder, you may not
+copy, modify, merge, publish, distribute, sublicense, or otherwise use any
+part of the Materials.
+
+Third-party notice: the vendored DINOv3 code under dinov3/ is distributed by
+Meta under the DINOv3 License and is not covered by the terms above; see
+dinov3/LICENSE.md. DINOv3 pretrained weights downloaded at runtime are also
+governed by the DINOv3 License.

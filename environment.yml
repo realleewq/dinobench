@@ -1,0 +1,20 @@
+name: dinoseg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # PyTorch wheels for CUDA 12.8 come from the dedicated index.
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.10.0+cu128
+      - torchvision==0.25.0+cu128
+      - pytorch-lightning==2.6.1
+      - torchmetrics==1.8.2
+      - numpy==2.4.2
+      - albumentations==2.0.8
+      - rasterio==1.4.4
+      - scikit-learn==1.8.0
+      - pillow==12.1.1
+      - matplotlib==3.10.8
+      - segmentation-models-pytorch==0.5.0

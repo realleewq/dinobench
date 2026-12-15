@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Testing / linting / typing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training artifacts
+lightning_logs/
+wandb/
+runs/
+outputs/
+logs/
+checkpoints/
+*.ckpt
+*.log
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Local data
+data/
+datasets/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
